@@ -1,11 +1,1553 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+
+	<!-- ── NAVBAR ── -->
+	<nav id="navbar">
+	<a href="#hero" class="nav-logo">
+		Aberturas<span></span>Modernos
+	</a>
+	<ul class="nav-links">
+		<li><a href="#productos">Productos</a></li>
+		<li><a href="#galeria">Trabajos</a></li>
+		<li><a href="#proceso">Proceso</a></li>
+		<li><a href="#nosotros">Nosotros</a></li>
+		<li><a href="#contacto">Contacto</a></li>
+	</ul>
+	<a href="#contacto" class="nav-cta">Pedir presupuesto</a>
+	<button class="hamburger" id="hamburger" aria-label="Menú">
+		<span></span><span></span><span></span>
+	</button>
+	</nav>
+
+	<!-- Mobile Menu -->
+	<div class="mobile-menu" id="mobileMenu">
+	<button class="mobile-close" id="mobileClose">✕</button>
+	<a href="#productos" class="mm-link">Productos</a>
+	<a href="#galeria" class="mm-link">Trabajos</a>
+	<a href="#proceso" class="mm-link">Proceso</a>
+	<a href="#nosotros" class="mm-link">Nosotros</a>
+	<a href="#contacto" class="mm-link">Contacto</a>
+	<a href="#contacto" style="font-size:1rem;letter-spacing:0.15em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.2);padding:0.875rem 2rem;color:#fff;text-decoration:none;margin-top:1rem;">Pedir presupuesto</a>
+	</div>
+
+	<!-- ── HERO ── -->
+	<section id="hero">
+	<div class="hero-bg">
+		<img class="hero-bg-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&q=80" alt="Casa moderna con aberturas de aluminio" loading="eager" />
+		<div class="hero-bg-overlay"></div>
+	</div>
+	<div class="hero-pattern"></div>
+	<div class="hero-frame">
+		<div class="hero-frame-pane"></div>
+		<div class="hero-frame-pane"></div>
+		<div class="hero-frame-pane"></div>
+		<div class="hero-frame-pane"></div>
+	</div>
+	<div class="hero-glow"></div>
+	
+	<div class="hero-content">
+		<p class="hero-eyebrow">Fabricación e Instalación</p>
+		<h1 class="hero-title">
+		Aberturas que<br>
+		<em>transforman</em><br>
+		tu hogar
+		</h1>
+		<p class="hero-subtitle">
+		Diseñamos e instalamos aberturas de aluminio y vidrio con máxima calidad, durabilidad y diseño para espacios que inspiran.
+		</p>
+		<div class="hero-actions">
+		<a href="#productos" class="btn-primary">
+			<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+			Ver productos
+		</a>
+		<a href="#contacto" class="btn-secondary">Solicitar presupuesto</a>
+		</div>
+	</div>
+	
+	<div class="hero-stats">
+		<div class="hero-stat">
+		<div class="hero-stat-num">500+</div>
+		<div class="hero-stat-label">Proyectos</div>
+		</div>
+		<div class="hero-stat">
+		<div class="hero-stat-num">15</div>
+		<div class="hero-stat-label">Años de exp.</div>
+		</div>
+		<div class="hero-stat">
+		<div class="hero-stat-num">100%</div>
+		<div class="hero-stat-label">Garantía</div>
+		</div>
+	</div>
+
+	<div class="scroll-indicator">
+		<div class="scroll-line"></div>
+		Scroll
+	</div>
+	</section>
+
+	<!-- ── PRODUCTOS ── -->
+	<section id="productos">
+	<div class="container">
+		<div class="products-header">
+		<div>
+			<div class="section-label reveal">Nuestros productos</div>
+			<h2 class="section-title reveal reveal-delay-1">Soluciones en <em>aluminio</em><br>para cada espacio</h2>
+		</div>
+		<p class="section-subtitle reveal reveal-delay-2" style="max-width:300px;">
+			Fabricamos con perfilería de primera línea y vidrios de alta especificación.
+		</p>
+		</div>
+		
+		<div class="products-grid reveal reveal-delay-1">
+		<!-- Card 1 -->
+		<div class="product-card">
+			<div class="product-card-img">
+			<div class="product-img-inner" style="height:100%;">
+				<img src="https://images.unsplash.com/photo-1541976590-713941681591?w=600&q=80" alt="Ventanas de aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+			</div>
+			</div>
+			<div class="product-card-body">
+			<div class="product-tag">Residencial · Comercial</div>
+			<div class="product-name">Ventanas de aluminio</div>
+			<div class="product-desc">Marco de aluminio de alta resistencia con perfiles de precisión. Disponibles en múltiples aperturas y acabados.</div>
+			</div>
+			<div class="product-arrow">→</div>
+		</div>
+		<!-- Card 2 -->
+		<div class="product-card">
+			<div class="product-card-img">
+			<div class="product-img-inner" style="height:100%;">
+				<img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=600&q=80" alt="Puertas de aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+			</div>
+			</div>
+			<div class="product-card-body">
+			<div class="product-tag">Entrada · Interior</div>
+			<div class="product-name">Puertas de aluminio</div>
+			<div class="product-desc">Solidez y elegancia en cada acceso. Con vidrio templado y herrajes de calidad superior.</div>
+			</div>
+			<div class="product-arrow">→</div>
+		</div>
+		<!-- Card 3 -->
+		<div class="product-card">
+			<div class="product-card-img">
+			<div class="product-img-inner" style="height:100%;">
+				<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Ventanas corredizas" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+			</div>
+			</div>
+			<div class="product-card-body">
+			<div class="product-tag">Ampliación · Paso libre</div>
+			<div class="product-name">Ventanas corredizas</div>
+			<div class="product-desc">Máxima apertura sin ocupar espacio. Rodamiento de precisión para un deslizamiento suave.</div>
+			</div>
+			<div class="product-arrow">→</div>
+		</div>
+		<!-- Card 4 -->
+		<div class="product-card">
+			<div class="product-card-img">
+			<div class="product-img-inner" style="height:100%;">
+				<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Ventanas DVH doble vidrio" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+			</div>
+			</div>
+			<div class="product-card-body">
+			<div class="product-tag">Alta eficiencia</div>
+			<div class="product-name">Ventanas DVH</div>
+			<div class="product-desc">Doble vidrio hermético para máxima aislación térmica y acústica. Ahorro energético garantizado.</div>
+			</div>
+			<div class="product-arrow">→</div>
+		</div>
+		<!-- Card 5 -->
+		<div class="product-card">
+			<div class="product-card-img">
+			<div class="product-img-inner" style="height:100%;">
+				<img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&q=80" alt="Cerramientos de aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+			</div>
+			</div>
+			<div class="product-card-body">
+			<div class="product-tag">Exterior · Protección</div>
+			<div class="product-name">Cerramientos</div>
+			<div class="product-desc">Sistemas completos de cerramiento para terrazas, balcones y galerías. Diseño personalizado.</div>
+			</div>
+			<div class="product-arrow">→</div>
+		</div>
+		<!-- Card 6 - Extra -->
+		<div class="product-card">
+			<div class="product-card-img">
+			<div class="product-img-inner" style="height:100%;">
+				<img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80" alt="Puerta balcón de aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
+			</div>
+			</div>
+			<div class="product-card-body">
+			<div class="product-tag">Ampliación de línea</div>
+			<div class="product-name">Puerta balcón</div>
+			<div class="product-desc">Combinación de ventana superior y puerta inferior en un único marco. Ideal para salida a balcón.</div>
+			</div>
+			<div class="product-arrow">→</div>
+		</div>
+		</div>
+	</div>
+	</section>
+
+	<!-- ── BENEFICIOS ── -->
+	<section id="beneficios">
+	<div class="container">
+		<div class="section-label reveal">Por qué elegirnos</div>
+		<h2 class="section-title reveal reveal-delay-1">Calidad en <em>cada detalle</em></h2>
+		<p class="section-subtitle reveal reveal-delay-2" style="color:rgba(255,255,255,0.4);margin-bottom:3.5rem;">
+		Cada abertura que fabricamos está diseñada para durar décadas con mínimo mantenimiento.
+		</p>
+		<div class="benefits-grid">
+		<div class="benefit-item reveal">
+			<div class="benefit-num">01</div>
+			<svg class="benefit-icon" viewBox="0 0 48 48" fill="none">
+			<rect x="8" y="8" width="32" height="32" rx="1" stroke="currentColor" stroke-width="2"/>
+			<path d="M8 24h32M24 8v32" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+			<circle cx="24" cy="24" r="4" fill="currentColor" opacity="0.4"/>
+			</svg>
+			<div class="benefit-title">Aislación térmica</div>
+			<div class="benefit-desc">Reducí hasta un 40% la pérdida de calor con nuestros sistemas de rotura de puente térmico y DVH.</div>
+		</div>
+		<div class="benefit-item reveal reveal-delay-1">
+			<div class="benefit-num">02</div>
+			<svg class="benefit-icon" viewBox="0 0 48 48" fill="none">
+			<circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2"/>
+			<circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/>
+			<path d="M24 10V6M24 42v-4M10 24H6M42 24h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+			</svg>
+			<div class="benefit-title">Aislación acústica</div>
+			<div class="benefit-desc">Sellado perimetral y vidrio laminado para un interior silencioso, ideal para zonas urbanas.</div>
+		</div>
+		<div class="benefit-item reveal reveal-delay-2">
+			<div class="benefit-num">03</div>
+			<svg class="benefit-icon" viewBox="0 0 48 48" fill="none">
+			<path d="M24 6l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+			<path d="M12 38l-4 4M36 38l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+			</svg>
+			<div class="benefit-title">Alta durabilidad</div>
+			<div class="benefit-desc">Aluminio de extrusión con tratamiento anodizado o lacado al horno. Resistente a la intemperie.</div>
+		</div>
+		<div class="benefit-item reveal reveal-delay-3">
+			<div class="benefit-num">04</div>
+			<svg class="benefit-icon" viewBox="0 0 48 48" fill="none">
+			<rect x="10" y="14" width="28" height="20" rx="1" stroke="currentColor" stroke-width="2"/>
+			<path d="M14 14V10M34 14V10M10 22h28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+			<circle cx="24" cy="28" r="3" fill="currentColor" opacity="0.5"/>
+			</svg>
+			<div class="benefit-title">Diseño moderno</div>
+			<div class="benefit-desc">Perfilería de líneas finas para grandes superficies vidriadas con máxima estética y luminosidad.</div>
+		</div>
+		<div class="benefit-item reveal reveal-delay-4">
+			<div class="benefit-num">05</div>
+			<svg class="benefit-icon" viewBox="0 0 48 48" fill="none">
+			<path d="M8 24c0-8.8 7.2-16 16-16s16 7.2 16 16" stroke="currentColor" stroke-width="2"/>
+			<path d="M16 32l8-8 4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+			</svg>
+			<div class="benefit-title">Bajo mantenimiento</div>
+			<div class="benefit-desc">A diferencia de la madera, el aluminio no se pudre ni requiere pintura periódica. Solo limpieza básica.</div>
+		</div>
+		<div class="benefit-item reveal reveal-delay-5">
+			<div class="benefit-num">06</div>
+			<svg class="benefit-icon" viewBox="0 0 48 48" fill="none">
+			<path d="M24 8v6M24 34v6M8 24h6M34 24h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+			<circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2"/>
+			<path d="M17 17l4 4M27 27l4 4M27 17l-4 4M17 27l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+			</svg>
+			<div class="benefit-title">Materiales de calidad</div>
+			<div class="benefit-desc">Trabajamos con proveedores certificados. Herrajes europeos, vidrios templados y perfiles de primera línea.</div>
+		</div>
+		</div>
+	</div>
+	</section>
+
+	<!-- ── PROCESO ── -->
+	<section id="proceso">
+	<div class="container">
+		<div class="proceso-header">
+		<div class="section-label reveal">Cómo trabajamos</div>
+		<h2 class="section-title reveal reveal-delay-1">Un proceso <em>claro</em><br>y transparente</h2>
+		</div>
+		<div class="proceso-steps">
+		<div class="step-item reveal">
+			<div class="step-num-wrap"><span class="step-num">01</span></div>
+			<div class="step-title">Consulta inicial</div>
+			<div class="step-desc">El cliente nos contacta para contarnos su proyecto. Sin compromiso y sin cargo.</div>
+		</div>
+		<div class="step-item reveal reveal-delay-1">
+			<div class="step-num-wrap"><span class="step-num">02</span></div>
+			<div class="step-title">Asesoramiento</div>
+			<div class="step-desc">Analizamos sus necesidades y recomendamos las mejores aberturas para su espacio y presupuesto.</div>
+		</div>
+		<div class="step-item reveal reveal-delay-2">
+			<div class="step-num-wrap"><span class="step-num">03</span></div>
+			<div class="step-title">Presupuesto</div>
+			<div class="step-desc">Enviamos una propuesta clara, detallada y personalizada. Sin letras chicas.</div>
+		</div>
+		<div class="step-item reveal reveal-delay-3">
+			<div class="step-num-wrap"><span class="step-num">04</span></div>
+			<div class="step-title">Fabricación</div>
+			<div class="step-desc">Las aberturas se fabrican en nuestro taller con materiales de alta calidad y control de calidad riguroso.</div>
+		</div>
+		<div class="step-item reveal reveal-delay-4">
+			<div class="step-num-wrap"><span class="step-num">05</span></div>
+			<div class="step-title">Instalación</div>
+			<div class="step-desc">Nuestro equipo realiza la instalación de forma precisa, limpia y en tiempo acordado.</div>
+		</div>
+		<div class="step-item reveal reveal-delay-5">
+			<div class="step-num-wrap"><span class="step-num">06</span></div>
+			<div class="step-title">Entrega final</div>
+			<div class="step-desc">Revisamos cada detalle junto al cliente para garantizar un resultado perfecto y duradero.</div>
+		</div>
+		</div>
+	</div>
+	</section>
+
+	<!-- ── GALERÍA ── -->
+	<section id="galeria" style="padding-bottom:0;">
+		<div class="container">
+			<div class="gallery-header">
+			<div class="section-label reveal">Nuestros trabajos</div>
+			<h2 class="section-title reveal reveal-delay-1">Proyectos que <em>hablan</em><br>por sí solos</h2>
+			</div>
+		</div>
+		<div class="gallery-grid reveal" style="max-width:1200px;margin:0 auto;">
+			<div class="gallery-item">
+				<img class="gallery-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80" alt="Frente residencial con aberturas de aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+				<div class="gallery-overlay"><div class="gallery-label">Frente residencial — CABA</div></div>
+			</div>
+			<div class="gallery-item">
+				<img class="gallery-img" src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=600&q=80" alt="Puertas de acceso aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+				<div class="gallery-overlay"><div class="gallery-label">Puertas de acceso — GBA</div></div>
+			</div>
+			<div class="gallery-item">
+				<img class="gallery-img" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Ventanal triple aluminio" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+				<div class="gallery-overlay"><div class="gallery-label">Ventanal triple — Tigre</div></div>
+			</div>
+			<div class="gallery-item">
+				<img class="gallery-img" src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80" alt="Puerta balcón" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+				<div class="gallery-overlay"><div class="gallery-label">Puerta balcón — San Isidro</div></div>
+			</div>
+			<div class="gallery-item">
+				<img class="gallery-img" src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=600&q=80" alt="Cerramiento galería" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+				<div class="gallery-overlay"><div class="gallery-label">Cerramiento galería — Olivos</div></div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ── NOSOTROS ── -->
+	<section id="nosotros">
+	<div class="container">
+		<div class="nosotros-grid">
+		<div class="nosotros-visual reveal">
+			<div class="nosotros-img-main">
+			<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Taller de fabricación de aberturas" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+			</div>
+			<div class="nosotros-img-accent">
+			<img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=400&q=80" alt="Detalle de instalación" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+			</div>
+			<div class="nosotros-badge">
+			<div class="nosotros-badge-num">15</div>
+			<div class="nosotros-badge-text">años de<br>experiencia</div>
+			</div>
+		</div>
+		
+		<div class="nosotros-text">
+			<div class="section-label reveal">Sobre nosotros</div>
+			<h2 class="section-title reveal reveal-delay-1">Artesanía industrial<br>con <em>propósito</em></h2>
+			<p class="reveal reveal-delay-2" style="font-size:0.9rem;color:var(--stone);line-height:1.8;margin-bottom:1rem;">
+			Somos una empresa familiar con más de 15 años fabricando e instalando aberturas de aluminio en el Gran Buenos Aires y CABA. Cada proyecto es una oportunidad de mejorar un espacio y una vida.
+			</p>
+			<p class="reveal reveal-delay-3" style="font-size:0.9rem;color:var(--stone);line-height:1.8;margin-bottom:2rem;">
+			Trabajamos con tecnología de punta, materiales premium y un equipo comprometido con la excelencia en cada etapa del proceso.
+			</p>
+			<div class="nosotros-features">
+			<div class="nos-feature reveal reveal-delay-1">
+				<div class="nos-feature-icon">
+				<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+				</div>
+				<div>
+				<div class="nos-feature-title">500+ proyectos completados</div>
+				<div class="nos-feature-desc">Casas, edificios y locales comerciales en toda la región.</div>
+				</div>
+			</div>
+			<div class="nos-feature reveal reveal-delay-2">
+				<div class="nos-feature-icon">
+				<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+				</div>
+				<div>
+				<div class="nos-feature-title">Garantía en todos los trabajos</div>
+				<div class="nos-feature-desc">Respaldamos cada instalación con garantía escrita.</div>
+				</div>
+			</div>
+			<div class="nos-feature reveal reveal-delay-3">
+				<div class="nos-feature-icon">
+				<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8l4 4 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+				</div>
+				<div>
+				<div class="nos-feature-title">Atención personalizada</div>
+				<div class="nos-feature-desc">Asesoramiento directo de nuestros expertos en cada etapa.</div>
+				</div>
+			</div>
+			</div>
+		</div>
+		</div>
+	</div>
+	</section>
+
+	<!-- ── CTA ── -->
+	<section id="cta">
+	<div class="cta-inner">
+		<p class="cta-eyebrow reveal">Trabajemos juntos</p>
+		<h2 class="cta-title reveal reveal-delay-1">Solicitá tu<br><em>presupuesto sin cargo</em></h2>
+		<p class="cta-sub reveal reveal-delay-2">
+		Te respondemos en menos de 24 horas con una propuesta personalizada para tu proyecto.
+		</p>
+		<a href="https://wa.me/5491100000000?text=Hola!%20Quisiera%20solicitar%20un%20presupuesto%20para%20aberturas." class="btn-whatsapp reveal reveal-delay-3" target="_blank">
+		<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+		Contactar por WhatsApp
+		</a>
+	</div>
+	</section>
+
+	<!-- ── CONTACTO ── -->
+	<section id="contacto">
+	<div class="container">
+		<div class="section-label reveal">Escribinos</div>
+		<h2 class="section-title reveal reveal-delay-1" style="color:var(--white);">Contanos tu <em style="color:var(--olive-pale);">proyecto</em></h2>
+		<div class="contacto-grid">
+		<div>
+			<p style="font-size:0.9rem;color:rgba(255,255,255,0.4);line-height:1.8;margin-bottom:2.5rem;margin-top:0.5rem;">
+			Estamos para ayudarte a encontrar la solución perfecta para tu hogar o proyecto comercial.
+			</p>
+			<div class="contacto-info-item reveal">
+			<div class="info-icon">
+				<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 1C5.13 1 2 4.13 2 8c0 5.25 7 9 7 9s7-3.75 7-9c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 116.5 8 2.5 2.5 0 019 10.5z" fill="currentColor"/></svg>
+			</div>
+			<div>
+				<div class="info-label">Dirección</div>
+				<div class="info-value">Av. San Martín 1234, Buenos Aires</div>
+			</div>
+			</div>
+			<div class="contacto-info-item reveal reveal-delay-1">
+			<div class="info-icon">
+				<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.6 1h10.8C15.3 1 17 2.7 17 4.6v8.8C17 15.3 15.3 17 13.4 17H4.6C2.7 17 1 15.3 1 13.4V4.6C1 2.7 2.7 1 4.6 1h-1zm.4 4l5 3.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+			</div>
+			<div>
+				<div class="info-label">Email</div>
+				<div class="info-value">contacto@aberturasmodernos.com.ar</div>
+			</div>
+			</div>
+			<div class="contacto-info-item reveal reveal-delay-2">
+			<div class="info-icon">
+				<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 1h3l1.5 4L6 6.5c1.5 3 4.5 6 7.5 7.5L15 12.5l4 1.5v3C19 17 16 19 9 12 2 5 1 2 1 1z" stroke="currentColor" stroke-width="1.5"/></svg>
+			</div>
+			<div>
+				<div class="info-label">Teléfono</div>
+				<div class="info-value">+54 11 0000-0000</div>
+			</div>
+			</div>
+			<div class="contacto-info-item reveal reveal-delay-3">
+			<div class="info-icon">
+				<svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M9 5v4l2.5 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+			</div>
+			<div>
+				<div class="info-label">Horario</div>
+				<div class="info-value">Lun–Vie 8:00–18:00 · Sáb 8:00–13:00</div>
+			</div>
+			</div>
+		</div>
+		
+		<form id="contactForm" class="reveal reveal-delay-2" onsubmit="handleSubmit(event)">
+			<div class="form-row">
+			<div class="form-field">
+				<label>Nombre</label>
+				<input type="text" placeholder="Tu nombre completo" required />
+			</div>
+			<div class="form-field">
+				<label>Teléfono</label>
+				<input type="tel" placeholder="+54 11 0000-0000" />
+			</div>
+			</div>
+			<div class="form-field">
+			<label>Email</label>
+			<input type="email" placeholder="tu@email.com" required />
+			</div>
+			<div class="form-field">
+			<label>Mensaje</label>
+			<textarea placeholder="Contanos tu proyecto, medidas, tipo de abertura..." required></textarea>
+			</div>
+			<button type="submit" class="btn-submit" id="submitBtn">
+			Enviar consulta
+			</button>
+			<div id="formSuccess" style="display:none;margin-top:1rem;padding:1rem;background:rgba(61,74,53,0.3);border:1px solid rgba(138,154,126,0.3);color:rgba(255,255,255,0.7);font-size:0.85rem;text-align:center;">
+			✓ Mensaje enviado. Te contactaremos pronto.
+			</div>
+		</form>
+		</div>
+	</div>
+	</section>
+
+	<!-- ── FOOTER ── -->
+	<footer>
+		<div class="footer-inner">
+			<div class="footer-top">
+				<div>
+					<div class="footer-logo">Aberturas<br>Modernos</div>
+					<p class="footer-tagline">Fabricamos e instalamos aberturas de aluminio y vidrio con calidad, diseño y compromiso desde 2009.</p>
+					<div class="footer-socials">
+						<a href="#" class="social-link" aria-label="Instagram">
+							<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+						</a>
+						<a href="#" class="social-link" aria-label="Facebook">
+							<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+						</a>
+						<a href="#" class="social-link" aria-label="WhatsApp">
+							<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+						</a>
+					</div>
+				</div>
+				<div>
+					<div class="footer-col-title">Productos</div>
+					<ul class="footer-links">
+					<li><a href="#productos">Ventanas de aluminio</a></li>
+					<li><a href="#productos">Puertas de aluminio</a></li>
+					<li><a href="#productos">Ventanas corredizas</a></li>
+					<li><a href="#productos">Ventanas DVH</a></li>
+					<li><a href="#productos">Cerramientos</a></li>
+					</ul>
+				</div>
+				<div>
+					<div class="footer-col-title">Empresa</div>
+					<ul class="footer-links">
+					<li><a href="#nosotros">Nosotros</a></li>
+					<li><a href="#proceso">Proceso</a></li>
+					<li><a href="#galeria">Galería</a></li>
+					<li><a href="#contacto">Contacto</a></li>
+					</ul>
+				</div>
+				<div>
+					<div class="footer-col-title">Contacto</div>
+					<ul class="footer-links">
+						<li><a href="tel:+541100000000">+54 11 0000-0000</a></li>
+						<li><a href="mailto:contacto@aberturasmodernos.com.ar">contacto@<br>aberturasmodernos.com.ar</a></li>
+						<li><a href="#">Av. San Martín 1234,<br>Buenos Aires</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<div class="footer-copy">© 2026 Aberturas Modernos. Todos los derechos reservados.</div>
+			</div>
+		</div>
+	</footer>
+
+	<!-- ── WHATSAPP FLOAT ── -->
+	<div class="wa-float">
+	<div class="wa-label">Consultá ahora</div>
+	<a href="https://wa.me/5491100000000?text=Hola!%20Quisiera%20consultar%20sobre%20aberturas." class="wa-btn" target="_blank" aria-label="WhatsApp">
+		<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+	</a>
+	</div>
 </Layout>
+
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+		--cream: #F5F2EC;
+		--cream-dark: #EDE8DF;
+		--charcoal: #1C1C1C;
+		--charcoal-light: #2E2E2E;
+		--olive: #3D4A35;
+		--olive-light: #4E5E44;
+		--olive-pale: #8A9A7E;
+		--stone: #8C8680;
+		--stone-light: #B8B3AD;
+		--white: #FFFFFF;
+		--font-display: 'Cormorant Garamond', Georgia, serif;
+		--font-body: 'DM Sans', sans-serif;
+		--transition: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+		font-family: var(--font-body);
+		background: var(--cream);
+		color: var(--charcoal);
+		overflow-x: hidden;
+		line-height: 1.6;
+    }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--cream); }
+    ::-webkit-scrollbar-thumb { background: var(--olive); border-radius: 2px; }
+
+    /* ─── NAVBAR ─── */
+    nav {
+		position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+		padding: 1.25rem 2rem;
+		display: flex; align-items: center; justify-content: space-between;
+		transition: all 0.4s var(--transition);
+    }
+    nav.scrolled {
+		background: rgba(245, 242, 236, 0.92);
+		backdrop-filter: blur(16px);
+		-webkit-backdrop-filter: blur(16px);
+		padding: 0.875rem 2rem;
+		box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+    }
+    .nav-logo {
+		font-family: var(--font-display);
+		font-size: 1.5rem;
+		font-weight: 500;
+		letter-spacing: 0.02em;
+		color: var(--white);
+		text-decoration: none;
+		display: flex; align-items: center; gap: 0.5rem;
+		transition: color 0.3s;
+    }
+    nav.scrolled .nav-logo { color: var(--charcoal); }
+    .nav-logo span {
+		display: inline-block;
+		width: 6px; height: 6px;
+		background: var(--olive-pale);
+		border-radius: 50%;
+		margin-bottom: 2px;
+    }
+    .nav-links {
+		display: flex; align-items: center; gap: 2rem;
+		list-style: none;
+    }
+    .nav-links a {
+		font-size: 0.8rem;
+		font-weight: 400;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.85);
+		text-decoration: none;
+		transition: color 0.3s;
+    }
+    nav.scrolled .nav-links a { color: var(--stone); }
+    .nav-links a:hover, nav.scrolled .nav-links a:hover { color: var(--olive); }
+    .nav-cta {
+		font-size: 0.75rem;
+		font-weight: 500;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		padding: 0.625rem 1.5rem;
+		border: 1px solid rgba(255,255,255,0.5);
+		color: var(--white);
+		background: transparent;
+		cursor: pointer;
+		text-decoration: none;
+		transition: all 0.3s;
+    }
+    nav.scrolled .nav-cta {
+		border-color: var(--olive);
+		color: var(--olive);
+    }
+    .nav-cta:hover { background: var(--olive); border-color: var(--olive); color: var(--white) !important; }
+
+    .hamburger {
+		display: none;
+		flex-direction: column; gap: 5px;
+		cursor: pointer; background: none; border: none; padding: 4px;
+    }
+    .hamburger span {
+		display: block; width: 24px; height: 1.5px;
+		background: var(--white);
+		transition: all 0.3s;
+    }
+    nav.scrolled .hamburger span { background: var(--charcoal); }
+    .mobile-menu {
+		display: none;
+		position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+		background: var(--charcoal);
+		z-index: 999;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 2.5rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+		font-family: var(--font-display);
+		font-size: 2.5rem;
+		font-weight: 300;
+		color: var(--cream);
+		text-decoration: none;
+		transition: color 0.3s;
+    }
+    .mobile-menu a:hover { color: var(--olive-pale); }
+    .mobile-close {
+		position: absolute; top: 1.5rem; right: 2rem;
+		font-size: 1.5rem; color: var(--cream);
+		background: none; border: none; cursor: pointer;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+		min-height: 100vh;
+		position: relative;
+		display: flex; align-items: flex-end;
+		overflow: hidden;
+    }
+    .hero-bg {
+		position: absolute; inset: 0;
+		background: url('https://i.pinimg.com/736x/4e/3e/b2/4e3eb25c2e9a3d4b0a7b1b2e3f4a5d6e.jpg') center/cover no-repeat;
+    }
+    .hero-bg-img {
+		position: absolute; inset: 0;
+		width: 100%; height: 100%;
+		object-fit: cover;
+		object-position: center;
+    }
+    .hero-bg-overlay {
+		position: absolute; inset: 0;
+		background: linear-gradient(160deg, rgba(15,22,12,0.85) 0%, rgba(20,30,16,0.75) 40%, rgba(10,18,8,0.70) 100%);
+    }
+    .hero-bg::after {
+		content: '';
+		position: absolute; inset: 0;
+		background: 
+			radial-gradient(ellipse 80% 60% at 70% 40%, rgba(93, 120, 80, 0.15) 0%, transparent 70%),
+			radial-gradient(ellipse 50% 80% at 20% 60%, rgba(0,0,0,0.4) 0%, transparent 70%);
+    }
+    /* Architectural window pattern overlay */
+    .hero-pattern {
+		position: absolute; inset: 0;
+		opacity: 0.04;
+		background-image: 
+        linear-gradient(to right, #fff 1px, transparent 1px),
+        linear-gradient(to bottom, #fff 1px, transparent 1px);
+		background-size: 80px 80px;
+    }
+    /* Large decorative window frame */
+    .hero-frame {
+		position: absolute;
+		right: 0; top: 0;
+		width: 55%;
+		height: 100%;
+		border-left: 1px solid rgba(255,255,255,0.06);
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr 1fr;
+    }
+    .hero-frame-pane {
+		border-right: 1px solid rgba(255,255,255,0.04);
+		border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .hero-frame-pane:nth-child(odd) {
+		background: rgba(255,255,255,0.015);
+    }
+    /* Inner glow */
+    .hero-glow {
+		position: absolute;
+		right: 10%; top: 15%;
+		width: 45%; height: 70%;
+		background: radial-gradient(ellipse, rgba(138, 154, 126, 0.12) 0%, transparent 70%);
+		pointer-events: none;
+    }
+
+    .hero-content {
+		position: relative; z-index: 2;
+		padding: 4rem 2rem 5rem;
+		max-width: 680px;
+    }
+    .hero-eyebrow {
+		font-size: 0.7rem;
+		font-weight: 400;
+		letter-spacing: 0.25em;
+		text-transform: uppercase;
+		color: var(--olive-pale);
+		margin-bottom: 1.5rem;
+		display: flex; align-items: center; gap: 1rem;
+    }
+    .hero-eyebrow::before {
+		content: '';
+		display: block;
+		width: 40px; height: 1px;
+		background: var(--olive-pale);
+    }
+    .hero-title {
+		font-family: var(--font-display);
+		font-size: clamp(3rem, 6vw, 5.5rem);
+		font-weight: 300;
+		line-height: 1.05;
+		color: var(--white);
+		margin-bottom: 1.5rem;
+		letter-spacing: -0.01em;
+    }
+    .hero-title em {
+		font-style: italic;
+		font-weight: 300;
+		color: var(--olive-pale);
+    }
+    .hero-subtitle {
+		font-size: 1rem;
+		font-weight: 300;
+		color: rgba(255,255,255,0.6);
+		line-height: 1.7;
+		max-width: 440px;
+		margin-bottom: 2.5rem;
+    }
+    .hero-actions {
+		display: flex; gap: 1rem; flex-wrap: wrap;
+    }
+    .btn-primary {
+		display: inline-flex; align-items: center; gap: 0.5rem;
+		padding: 0.875rem 2rem;
+		background: var(--olive);
+		color: var(--white);
+		font-size: 0.8rem;
+		font-weight: 500;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		text-decoration: none;
+		border: none; cursor: pointer;
+		transition: all 0.35s var(--transition);
+    }
+    .btn-primary:hover { background: var(--olive-light); transform: translateY(-1px); }
+    .btn-secondary {
+		display: inline-flex; align-items: center; gap: 0.5rem;
+		padding: 0.875rem 2rem;
+		background: transparent;
+		color: rgba(255,255,255,0.8);
+		font-size: 0.8rem;
+		font-weight: 400;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		text-decoration: none;
+		border: 1px solid rgba(255,255,255,0.25);
+		transition: all 0.35s var(--transition);
+    }
+    .btn-secondary:hover { border-color: rgba(255,255,255,0.6); color: var(--white); }
+    .hero-stats {
+		position: absolute;
+		right: 2rem; bottom: 4rem;
+		z-index: 2;
+		display: flex; gap: 2.5rem;
+    }
+    .hero-stat { text-align: right; }
+    .hero-stat-num {
+		font-family: var(--font-display);
+		font-size: 2.5rem;
+		font-weight: 300;
+		color: var(--white);
+		line-height: 1;
+    }
+    .hero-stat-label {
+		font-size: 0.7rem;
+		letter-spacing: 0.15em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.4);
+		margin-top: 0.25rem;
+    }
+    .scroll-indicator {
+		position: absolute;
+		bottom: 2rem; left: 2rem;
+		z-index: 2;
+		display: flex; align-items: center; gap: 0.75rem;
+		font-size: 0.65rem;
+		letter-spacing: 0.2em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.3);
+    }
+    .scroll-line {
+		width: 32px; height: 1px;
+		background: rgba(255,255,255,0.2);
+		position: relative;
+		overflow: hidden;
+    }
+    .scroll-line::after {
+		content: '';
+		position: absolute; top: 0; left: -100%;
+		width: 100%; height: 100%;
+		background: rgba(255,255,255,0.6);
+		animation: scrollLine 2s ease-in-out infinite;
+    }
+    @keyframes scrollLine {
+		0% { left: -100%; }
+		50% { left: 0%; }
+		100% { left: 100%; }
+    }
+
+    /* ─── SECTION COMMONS ─── */
+    section { padding: 6rem 2rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-label {
+		font-size: 0.7rem;
+		font-weight: 400;
+		letter-spacing: 0.25em;
+		text-transform: uppercase;
+		color: var(--olive);
+		margin-bottom: 1rem;
+		display: flex; align-items: center; gap: 1rem;
+    }
+    .section-label::before {
+		content: '';
+		display: block; width: 30px; height: 1px;
+		background: var(--olive);
+    }
+    .section-title {
+		font-family: var(--font-display);
+		font-size: clamp(2.2rem, 4vw, 3.5rem);
+		font-weight: 300;
+		line-height: 1.1;
+		letter-spacing: -0.01em;
+		margin-bottom: 1rem;
+    }
+    .section-title em { font-style: italic; color: var(--olive); }
+    .section-subtitle {
+		font-size: 0.95rem;
+		font-weight: 300;
+		color: var(--stone);
+		max-width: 540px;
+		line-height: 1.7;
+    }
+
+    /* ─── PRODUCTS ─── */
+    #productos { background: var(--white); }
+    .products-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-end;
+		margin-bottom: 3.5rem;
+		gap: 2rem;
+		flex-wrap: wrap;
+    }
+    .products-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+		gap: 1.5px;
+		background: var(--stone-light);
+    }
+    .product-card {
+		background: var(--white);
+		overflow: hidden;
+		cursor: pointer;
+		position: relative;
+    }
+    .product-card-img {
+		height: 280px;
+		overflow: hidden;
+		position: relative;
+    }
+    .product-img-inner {
+		width: 100%; height: 100%;
+		transition: transform 0.7s var(--transition);
+		display: flex; align-items: center; justify-content: center;
+    }
+    .product-card:hover .product-img-inner { transform: scale(1.04); }
+    /* SVG-based product illustrations */
+    .product-illustration {
+		width: 100%; height: 100%;
+		display: flex; align-items: center; justify-content: center;
+    }
+    .product-card-body { padding: 1.75rem; }
+    .product-tag {
+		font-size: 0.65rem;
+		letter-spacing: 0.2em;
+		text-transform: uppercase;
+		color: var(--olive-pale);
+		margin-bottom: 0.5rem;
+    }
+    .product-name {
+		font-family: var(--font-display);
+		font-size: 1.5rem;
+		font-weight: 400;
+		margin-bottom: 0.5rem;
+    }
+    .product-desc {
+		font-size: 0.875rem;
+		color: var(--stone);
+		line-height: 1.6;
+    }
+    .product-arrow {
+		position: absolute; bottom: 1.75rem; right: 1.75rem;
+		width: 36px; height: 36px;
+		border: 1px solid var(--stone-light);
+		display: flex; align-items: center; justify-content: center;
+		font-size: 0.875rem;
+		color: var(--stone);
+		transition: all 0.3s;
+    }
+    .product-card:hover .product-arrow {
+		background: var(--olive);
+		border-color: var(--olive);
+		color: var(--white);
+    }
+
+    /* ─── BENEFITS ─── */
+    #beneficios { background: var(--charcoal); color: var(--white); }
+    #beneficios .section-title { color: var(--white); }
+    #beneficios .section-label { color: var(--olive-pale); }
+    #beneficios .section-label::before { background: var(--olive-pale); }
+    .benefits-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+		gap: 0;
+    }
+    .benefit-item {
+		padding: 2.5rem;
+		border: 1px solid rgba(255,255,255,0.06);
+		transition: background 0.3s;
+		position: relative;
+		overflow: hidden;
+    }
+    .benefit-item::before {
+		content: '';
+		position: absolute; top: 0; left: 0;
+		width: 2px; height: 0;
+		background: var(--olive);
+		transition: height 0.4s var(--transition);
+    }
+    .benefit-item:hover::before { height: 100%; }
+    .benefit-item:hover { background: rgba(255,255,255,0.02); }
+    .benefit-icon {
+		width: 48px; height: 48px;
+		margin-bottom: 1.5rem;
+		color: var(--olive-pale);
+    }
+    .benefit-num {
+		font-family: var(--font-display);
+		font-size: 3.5rem;
+		font-weight: 300;
+		color: rgba(255,255,255,0.04);
+		position: absolute;
+		top: 1.5rem; right: 1.5rem;
+		line-height: 1;
+    }
+    .benefit-title {
+		font-family: var(--font-display);
+		font-size: 1.35rem;
+		font-weight: 400;
+		margin-bottom: 0.75rem;
+		color: var(--white);
+    }
+    .benefit-desc {
+		font-size: 0.85rem;
+		color: rgba(255,255,255,0.45);
+		line-height: 1.7;
+    }
+
+    /* ─── PROCESO ─── */
+    #proceso { background: var(--cream); }
+    .proceso-header { margin-bottom: 4rem; }
+    .proceso-steps {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 0;
+		position: relative;
+    }
+    .proceso-steps::before {
+		content: '';
+		position: absolute;
+		top: 2.5rem; left: 16.67%; right: 16.67%;
+		height: 1px;
+		background: var(--stone-light);
+    }
+    .step-item {
+		padding: 1.5rem;
+		position: relative;
+    }
+    .step-num-wrap {
+		width: 48px; height: 48px;
+		border: 1px solid var(--stone-light);
+		background: var(--cream);
+		display: flex; align-items: center; justify-content: center;
+		margin-bottom: 1.5rem;
+		position: relative;
+		z-index: 1;
+		transition: all 0.3s;
+    }
+    .step-item:hover .step-num-wrap {
+		background: var(--olive);
+		border-color: var(--olive);
+    }
+    .step-num {
+		font-family: var(--font-display);
+		font-size: 1.1rem;
+		font-weight: 500;
+		color: var(--olive);
+		transition: color 0.3s;
+    }
+    .step-item:hover .step-num { color: var(--white); }
+    .step-title {
+		font-family: var(--font-display);
+		font-size: 1.2rem;
+		font-weight: 500;
+		margin-bottom: 0.5rem;
+    }
+    .step-desc {
+		font-size: 0.85rem;
+		color: var(--stone);
+		line-height: 1.7;
+    }
+
+    /* ─── GALLERY ─── */
+    #galeria { background: var(--white); padding-bottom: 0; }
+    .gallery-header { margin-bottom: 3rem; }
+    .gallery-grid {
+		display: grid;
+		grid-template-columns: 2fr 1fr 1fr;
+		grid-template-rows: 340px 340px;
+		gap: 3px;
+    }
+    .gallery-item {
+		overflow: hidden;
+		position: relative;
+		cursor: pointer;
+    }
+    .gallery-item:first-child { grid-row: 1 / 3; }
+    .gallery-img {
+		width: 100%; height: 100%;
+		object-fit: cover;
+		display: block;
+		transition: transform 0.7s var(--transition);
+    }
+    .gallery-item:hover .gallery-img { transform: scale(1.05); }
+    .gallery-overlay {
+		position: absolute; inset: 0;
+		background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%);
+		opacity: 0;
+		transition: opacity 0.4s;
+		display: flex; align-items: flex-end;
+		padding: 1.5rem;
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-label {
+		font-size: 0.75rem;
+		letter-spacing: 0.15em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.8);
+    }
+
+    /* Gallery placeholder visuals */
+    .gallery-visual {
+		width: 100%; height: 100%;
+		display: flex; align-items: center; justify-content: center;
+    }
+
+    /* ─── NOSOTROS ─── */
+    #nosotros { background: var(--cream-dark); }
+    .nosotros-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 5rem;
+		align-items: center;
+    }
+    .nosotros-visual {
+		position: relative;
+		height: 520px;
+    }
+    .nosotros-img-main {
+		position: absolute;
+		top: 0; left: 0;
+		width: 78%;
+		height: 85%;
+		overflow: hidden;
+    }
+    .nosotros-img-accent {
+		position: absolute;
+		bottom: 0; right: 0;
+		width: 48%;
+		height: 50%;
+		overflow: hidden;
+		border: 4px solid var(--cream-dark);
+    }
+    .nos-visual-fill {
+		width: 100%; height: 100%;
+		display: flex; align-items: center; justify-content: center;
+    }
+    .nosotros-badge {
+		position: absolute;
+		top: 50%; left: 70%;
+		transform: translate(-50%, -50%);
+		width: 100px; height: 100px;
+		background: var(--olive);
+		display: flex; flex-direction: column;
+		align-items: center; justify-content: center;
+		color: var(--white);
+		border: 4px solid var(--cream-dark);
+		z-index: 2;
+    }
+    .nosotros-badge-num {
+		font-family: var(--font-display);
+		font-size: 2rem;
+		font-weight: 300;
+		line-height: 1;
+    }
+    .nosotros-badge-text {
+		font-size: 0.55rem;
+		letter-spacing: 0.1em;
+		text-transform: uppercase;
+		opacity: 0.8;
+		text-align: center;
+    }
+    .nosotros-text .section-label { margin-top: 0; }
+    .nosotros-features {
+		display: flex; flex-direction: column; gap: 1rem;
+		margin-top: 2.5rem;
+    }
+    .nos-feature {
+		display: flex; gap: 1rem;
+		align-items: flex-start;
+		padding: 1.25rem;
+		background: rgba(255,255,255,0.5);
+		transition: background 0.3s;
+    }
+    .nos-feature:hover { background: rgba(255,255,255,0.8); }
+    .nos-feature-icon {
+		width: 36px; height: 36px;
+		background: var(--olive);
+		display: flex; align-items: center; justify-content: center;
+		flex-shrink: 0;
+		color: var(--white);
+		font-size: 0.9rem;
+    }
+    .nos-feature-title {
+		font-size: 0.875rem;
+		font-weight: 500;
+		margin-bottom: 0.2rem;
+    }
+    .nos-feature-desc {
+		font-size: 0.8rem;
+		color: var(--stone);
+		line-height: 1.5;
+    }
+
+    /* ─── CTA ─── */
+    #cta {
+		background: var(--olive);
+		padding: 5rem 2rem;
+		text-align: center;
+    }
+    .cta-inner { max-width: 640px; margin: 0 auto; }
+    .cta-eyebrow {
+		font-size: 0.7rem;
+		letter-spacing: 0.25em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.5);
+		margin-bottom: 1rem;
+    }
+    .cta-title {
+		font-family: var(--font-display);
+		font-size: clamp(2.2rem, 5vw, 3.5rem);
+		font-weight: 300;
+		color: var(--white);
+		line-height: 1.1;
+		margin-bottom: 1.5rem;
+    }
+    .cta-title em { font-style: italic; color: rgba(255,255,255,0.65); }
+    .cta-sub {
+		font-size: 0.95rem;
+		color: rgba(255,255,255,0.6);
+		margin-bottom: 2.5rem;
+		line-height: 1.7;
+    }
+    .btn-whatsapp {
+		display: inline-flex; align-items: center; gap: 0.75rem;
+		padding: 1rem 2.5rem;
+		background: var(--white);
+		color: var(--olive);
+		font-size: 0.875rem;
+		font-weight: 500;
+		letter-spacing: 0.08em;
+		text-decoration: none;
+		transition: all 0.3s;
+    }
+    .btn-whatsapp:hover { background: var(--charcoal); color: var(--white); }
+    .btn-whatsapp svg { width: 20px; height: 20px; }
+
+    /* ─── CONTACTO ─── */
+    #contacto { background: var(--charcoal); }
+    #contacto .section-title { color: var(--white); }
+    #contacto .section-label { color: var(--olive-pale); }
+    #contacto .section-label::before { background: var(--olive-pale); }
+    .contacto-grid {
+		display: grid;
+		grid-template-columns: 1fr 1.4fr;
+		gap: 5rem;
+		align-items: start;
+		margin-top: 3.5rem;
+    }
+    .contacto-info-item {
+		display: flex; gap: 1rem;
+		margin-bottom: 1.75rem;
+    }
+    .info-icon {
+		width: 40px; height: 40px;
+		border: 1px solid rgba(255,255,255,0.1);
+		display: flex; align-items: center; justify-content: center;
+		color: var(--olive-pale); flex-shrink: 0;
+    }
+    .info-label {
+		font-size: 0.65rem;
+		letter-spacing: 0.15em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.3);
+		margin-bottom: 0.25rem;
+    }
+    .info-value {
+		font-size: 0.9rem;
+		color: rgba(255,255,255,0.75);
+    }
+    .form-field { margin-bottom: 1.25rem; }
+    .form-field label {
+		display: block;
+		font-size: 0.7rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.35);
+		margin-bottom: 0.5rem;
+    }
+    .form-field input,
+    .form-field textarea {
+		width: 100%;
+		padding: 0.875rem 1rem;
+		background: rgba(255,255,255,0.04);
+		border: 1px solid rgba(255,255,255,0.08);
+		color: var(--white);
+		font-family: var(--font-body);
+		font-size: 0.9rem;
+		outline: none;
+		transition: border-color 0.3s;
+		-webkit-appearance: none;
+    }
+    .form-field input:focus,
+    .form-field textarea:focus { border-color: var(--olive-pale); }
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: rgba(255,255,255,0.2); }
+    .form-field textarea { height: 120px; resize: none; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .btn-submit {
+		width: 100%;
+		padding: 1rem;
+		background: var(--olive);
+		color: var(--white);
+		font-family: var(--font-body);
+		font-size: 0.8rem;
+		font-weight: 500;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		border: none; cursor: pointer;
+		transition: background 0.3s;
+    }
+    .btn-submit:hover { background: var(--olive-light); }
+
+    /* ─── FOOTER ─── */
+    footer {
+		background: #111;
+		padding: 3.5rem 2rem 2rem;
+    }
+    .footer-inner {
+		max-width: 1200px; margin: 0 auto;
+    }
+    .footer-top {
+		display: grid;
+		grid-template-columns: 1.5fr 1fr 1fr 1fr;
+		gap: 3rem;
+		padding-bottom: 3rem;
+		border-bottom: 1px solid rgba(255,255,255,0.06);
+		margin-bottom: 2rem;
+    }
+    .footer-logo {
+		font-family: var(--font-display);
+		font-size: 1.5rem;
+		font-weight: 400;
+		color: var(--white);
+		margin-bottom: 1rem;
+    }
+    .footer-tagline {
+		font-size: 0.825rem;
+		color: rgba(255,255,255,0.3);
+		line-height: 1.6;
+		max-width: 240px;
+    }
+    .footer-col-title {
+		font-size: 0.65rem;
+		letter-spacing: 0.2em;
+		text-transform: uppercase;
+		color: rgba(255,255,255,0.3);
+		margin-bottom: 1.25rem;
+    }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 0.625rem; }
+    .footer-links a {
+		font-size: 0.85rem;
+		color: rgba(255,255,255,0.5);
+		text-decoration: none;
+		transition: color 0.3s;
+    }
+    .footer-links a:hover { color: var(--olive-pale); }
+    .footer-socials {
+		display: flex; gap: 0.75rem; margin-top: 1.5rem;
+    }
+    .social-link {
+		width: 36px; height: 36px;
+		border: 1px solid rgba(255,255,255,0.1);
+		display: flex; align-items: center; justify-content: center;
+		color: rgba(255,255,255,0.4);
+		text-decoration: none;
+		font-size: 0.8rem;
+		transition: all 0.3s;
+    }
+    .social-link:hover { background: var(--olive); border-color: var(--olive); color: var(--white); }
+    .footer-bottom {
+		display: flex; justify-content: space-between; align-items: center;
+		flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-copy {
+		font-size: 0.75rem;
+		color: rgba(255,255,255,0.2);
+    }
+    .footer-legal {
+		display: flex; gap: 1.5rem;
+    }
+    .footer-legal a {
+		font-size: 0.75rem;
+		color: rgba(255,255,255,0.2);
+		text-decoration: none;
+    }
+
+    /* ─── WHATSAPP FLOAT ─── */
+    .wa-float {
+		position: fixed;
+		bottom: 2rem; right: 2rem;
+		z-index: 900;
+		display: flex; align-items: center; gap: 0.75rem;
+    }
+    .wa-label {
+		background: var(--charcoal);
+		color: var(--white);
+		font-size: 0.75rem;
+		padding: 0.5rem 0.875rem;
+		white-space: nowrap;
+		opacity: 0;
+		transform: translateX(8px);
+		transition: all 0.3s;
+		pointer-events: none;
+    }
+    .wa-float:hover .wa-label {
+		opacity: 1; transform: translateX(0);
+    }
+    .wa-btn {
+		width: 54px; height: 54px;
+		background: #25D366;
+		border-radius: 50%;
+		display: flex; align-items: center; justify-content: center;
+		color: var(--white);
+		text-decoration: none;
+		box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35);
+		transition: all 0.3s;
+    }
+    .wa-btn:hover { transform: scale(1.08); box-shadow: 0 6px 28px rgba(37, 211, 102, 0.45); }
+    .wa-btn svg { width: 26px; height: 26px; }
+
+    /* ─── ANIMATIONS ─── */
+    .reveal {
+		opacity: 0;
+		transform: translateY(24px);
+		transition: opacity 0.7s var(--transition), transform 0.7s var(--transition);
+    }
+    .reveal.visible {
+		opacity: 1;
+		transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+    .reveal-delay-5 { transition-delay: 0.5s; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+		.hero-frame { width: 45%; }
+		.hero-stats { gap: 1.5rem; }
+		.nosotros-grid { grid-template-columns: 1fr; gap: 3rem; }
+		.nosotros-visual { height: 380px; }
+		.footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+		.proceso-steps { grid-template-columns: repeat(2, 1fr); }
+		.proceso-steps::before { display: none; }
+    }
+    @media (max-width: 768px) {
+		nav { padding: 1rem 1.25rem; }
+		nav.scrolled { padding: 0.75rem 1.25rem; }
+		.nav-links, .nav-cta { display: none; }
+		.hamburger { display: flex; }
+		.hero-content { padding: 2rem 1.25rem 4rem; }
+		.hero-stats { display: none; }
+		.hero-frame { display: none; }
+		section { padding: 4rem 1.25rem; }
+		.products-grid { grid-template-columns: 1fr; gap: 1px; }
+		.benefits-grid { grid-template-columns: 1fr; }
+		.proceso-steps { grid-template-columns: 1fr; }
+		.gallery-grid {
+			grid-template-columns: 1fr 1fr;
+			grid-template-rows: 200px 200px 200px;
+		}
+		.gallery-item:first-child { grid-row: 1 / 2; grid-column: 1 / 3; }
+		.contacto-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+		.footer-top { grid-template-columns: 1fr; gap: 2rem; }
+		.footer-bottom { flex-direction: column; text-align: center; }
+		.form-row { grid-template-columns: 1fr; }
+		.products-header { flex-direction: column; align-items: flex-start; }
+    }
+</style>
+
+<script>
+	// ── Navbar scroll ──
+	const navbar = document.getElementById('navbar');
+	window.addEventListener('scroll', () => {
+		navbar.classList.toggle('scrolled', window.scrollY > 60);
+	});
+
+	// ── Mobile menu ──
+	const hamburger = document.getElementById('hamburger');
+	const mobileMenu = document.getElementById('mobileMenu');
+	const mobileClose = document.getElementById('mobileClose');
+	hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+	mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+	document.querySelectorAll('.mm-link').forEach(link => {
+		link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+	});
+
+	// ── Scroll reveal ──
+	const reveals = document.querySelectorAll('.reveal');
+	const observer = new IntersectionObserver((entries) => {
+		entries.forEach(entry => {
+		if (entry.isIntersecting) {
+			entry.target.classList.add('visible');
+			observer.unobserve(entry.target);
+		}
+		});
+	}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+	reveals.forEach(el => observer.observe(el));
+
+	// ── Form ──
+	function handleSubmit(e) {
+		e.preventDefault();
+		const btn = document.getElementById('submitBtn');
+		const success = document.getElementById('formSuccess');
+		btn.textContent = 'Enviando...';
+		btn.disabled = true;
+		setTimeout(() => {
+		btn.style.display = 'none';
+		success.style.display = 'block';
+		}, 1200);
+	}
+
+	// ── Smooth anchor ──
+	document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+		anchor.addEventListener('click', e => {
+		const target = document.querySelector(anchor.getAttribute('href'));
+		if (target) {
+			e.preventDefault();
+			target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+		}
+		});
+	});
+</script>
