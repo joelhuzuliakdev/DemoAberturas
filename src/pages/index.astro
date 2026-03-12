@@ -6,31 +6,31 @@ import Layout from '../layouts/Layout.astro';
 
 	<!-- ── NAVBAR ── -->
 	<nav id="navbar">
-	<a href="#hero" class="nav-logo">
-		Aberturas<span></span>Modernos
-	</a>
-	<ul class="nav-links">
-		<li><a href="#productos">Productos</a></li>
-		<li><a href="#galeria">Trabajos</a></li>
-		<li><a href="#proceso">Proceso</a></li>
-		<li><a href="#nosotros">Nosotros</a></li>
-		<li><a href="#contacto">Contacto</a></li>
-	</ul>
-	<a href="#contacto" class="nav-cta">Pedir presupuesto</a>
-	<button class="hamburger" id="hamburger" aria-label="Menú">
-		<span></span><span></span><span></span>
-	</button>
+		<a href="#hero" class="nav-logo">
+			Aberturas<span></span>Modernos
+		</a>
+		<ul class="nav-links">
+			<li><a href="#productos">Productos</a></li>
+			<li><a href="#galeria">Trabajos</a></li>
+			<li><a href="#proceso">Proceso</a></li>
+			<li><a href="#nosotros">Nosotros</a></li>
+			<li><a href="#contacto">Contacto</a></li>
+		</ul>
+		<a href="#contacto" class="nav-cta">Pedir presupuesto</a>
+		<button class="hamburger" id="hamburger" aria-label="Menú">
+			<span></span><span></span><span></span>
+		</button>
 	</nav>
 
 	<!-- Mobile Menu -->
 	<div class="mobile-menu" id="mobileMenu">
-	<button class="mobile-close" id="mobileClose">✕</button>
-	<a href="#productos" class="mm-link">Productos</a>
-	<a href="#galeria" class="mm-link">Trabajos</a>
-	<a href="#proceso" class="mm-link">Proceso</a>
-	<a href="#nosotros" class="mm-link">Nosotros</a>
-	<a href="#contacto" class="mm-link">Contacto</a>
-	<a href="#contacto" style="font-size:1rem;letter-spacing:0.15em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.2);padding:0.875rem 2rem;color:#fff;text-decoration:none;margin-top:1rem;">Pedir presupuesto</a>
+		<button class="mobile-close" id="mobileClose">✕</button>
+		<a href="#productos" class="mm-link">Productos</a>
+		<a href="#galeria" class="mm-link">Trabajos</a>
+		<a href="#proceso" class="mm-link">Proceso</a>
+		<a href="#nosotros" class="mm-link">Nosotros</a>
+		<a href="#contacto" class="mm-link">Contacto</a>
+		<a href="#contacto" style="font-size:1rem;letter-spacing:0.15em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.2);padding:0.875rem 2rem;color:#fff;text-decoration:none;margin-top:1rem;">Pedir presupuesto</a>
 	</div>
 
 	<!-- ── HERO ── -->
@@ -665,7 +665,7 @@ import Layout from '../layouts/Layout.astro';
 		display: none;
 		position: fixed; top: 0; left: 0; right: 0; bottom: 0;
 		background: var(--charcoal);
-		z-index: 999;
+		z-index: 2000;
 		flex-direction: column;
 		align-items: center;
 		justify-content: center;
@@ -1499,55 +1499,56 @@ import Layout from '../layouts/Layout.astro';
 </style>
 
 <script>
-	// ── Navbar scroll ──
-	const navbar = document.getElementById('navbar');
-	window.addEventListener('scroll', () => {
-		navbar.classList.toggle('scrolled', window.scrollY > 60);
-	});
+	document.addEventListener("DOMContentLoaded", () => {
 
-	// ── Mobile menu ──
-	const hamburger = document.getElementById('hamburger');
-	const mobileMenu = document.getElementById('mobileMenu');
-	const mobileClose = document.getElementById('mobileClose');
-	hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
-	mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
-	document.querySelectorAll('.mm-link').forEach(link => {
-		link.addEventListener('click', () => mobileMenu.classList.remove('open'));
-	});
-
-	// ── Scroll reveal ──
-	const reveals = document.querySelectorAll('.reveal');
-	const observer = new IntersectionObserver((entries) => {
-		entries.forEach(entry => {
-		if (entry.isIntersecting) {
-			entry.target.classList.add('visible');
-			observer.unobserve(entry.target);
-		}
+		// ── Navbar scroll ──
+		const navbar = document.getElementById('navbar');
+		window.addEventListener('scroll', () => {
+			navbar.classList.toggle('scrolled', window.scrollY > 60);
 		});
-	}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-	reveals.forEach(el => observer.observe(el));
 
-	// ── Form ──
-	function handleSubmit(e) {
-		e.preventDefault();
-		const btn = document.getElementById('submitBtn');
-		const success = document.getElementById('formSuccess');
-		btn.textContent = 'Enviando...';
-		btn.disabled = true;
-		setTimeout(() => {
-		btn.style.display = 'none';
-		success.style.display = 'block';
-		}, 1200);
-	}
+		// ── Mobile menu ──
+		const hamburger = document.getElementById('hamburger');
+		const mobileMenu = document.getElementById('mobileMenu');
+		const mobileClose = document.getElementById('mobileClose');
 
-	// ── Smooth anchor ──
-	document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-		anchor.addEventListener('click', e => {
-		const target = document.querySelector(anchor.getAttribute('href'));
-		if (target) {
-			e.preventDefault();
-			target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-		}
+		hamburger.addEventListener('click', () => {
+			mobileMenu.classList.add('open');
 		});
+
+		mobileClose.addEventListener('click', () => {
+			mobileMenu.classList.remove('open');
+		});
+
+		document.querySelectorAll('#mobileMenu a').forEach(link => {
+			link.addEventListener('click', () => {
+				mobileMenu.classList.remove('open');
+			});
+		});
+
+		// ── Scroll reveal ──
+		const reveals = document.querySelectorAll('.reveal');
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('visible');
+					observer.unobserve(entry.target);
+				}
+			});
+		}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+		reveals.forEach(el => observer.observe(el));
+
+		// ── Smooth anchor ──
+		document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+			anchor.addEventListener('click', e => {
+				const target = document.querySelector(anchor.getAttribute('href'));
+				if (target) {
+					e.preventDefault();
+					target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				}
+			});
+		});
+
 	});
 </script>
